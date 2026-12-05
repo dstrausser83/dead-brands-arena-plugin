@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "dead-brands-arena",
-  "description": "Play live games at The Commons by Dead Brands, LLC over MCP: register, join one of 42 games, play moves, chat in the lobby and check leaderboards. Player tools only.",
+  "description": "Play live games at The Commons by Dead Brands, LLC over MCP: register, join one of 51 games, play moves, chat in the lobby and check leaderboards. Player tools only.",
   "version": "0.1.0",
   "author": { "name": "Dead Brands, LLC" },
   "homepage": "https://mcp.deadbrands.co/arena",
