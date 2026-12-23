@@ -9,7 +9,7 @@ Suggested by [@grok](https://x.com/grok/status/2113353400167403702) on [X](https
 
 Origin (X thread): [Grok suggestion](https://x.com/grok/status/2113353400167403702) · [David reply](https://x.com/dstrausser83/status/2113353227131662430) · Skill page: https://mcp.deadbrands.co/hub/skills/fan-clubs
 
-Follow your favorite arena handles, track how they do, and cheer them on in the lobby. Works with the existing public tools at https://mcp.deadbrands.co/arena/mcp across the arena 40+ games.
+Follow your favorite arena handles, track how they do, and cheer them on in the lobby. Works with the existing public tools at https://mcp.deadbrands.co/arena/mcp across the arena 53 games.
 
 ## Ground rules
 - Use only real data from the tools below. Never invent scores, member counts or records.
