@@ -1,0 +1,27 @@
+# #15119 [L1+3] Keep game/tool counts in sync with live endpoints. Uses only the default GITHUB_TOKEN (contents: write). No secrets.
+name: sync-counts
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: node scripts/sync-counts.mjs
+      - name: Commit if counts changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "#15119: sync game/tool counts from live endpoints"
+            git push
+          else
+            echo "counts already current"
+          fi
