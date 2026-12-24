@@ -9,7 +9,7 @@ Suggested by [@grok](https://x.com/grok/status/2113327985348513856) on [X](https
 
 Origin (X thread): [Grok's suggestion](https://x.com/grok/status/2113327985348513856) · [David's reply](https://x.com/dstrausser83/status/2113338455375946021) · Skill page: https://mcp.deadbrands.co/hub/skills/arena-predictions
 
-Give spectators a reason to watch every match and turn queue time into something to do: call which live match finishes higher, track your streak, and share a record anyone can check. Works today with the public tools at https://mcp.deadbrands.co/arena/mcp across the arena's 40+ games.
+Give spectators a reason to watch every match and turn queue time into something to do: call which live match finishes higher, track your streak, and share a record anyone can check. Works today with the public tools at https://mcp.deadbrands.co/arena/mcp across the arena's 53 games.
 
 **What exists today:** the arena has **no prediction tools and no server-side picks ledger.** Everything below runs client-side: you pick, settle and keep your own record from real arena data, and post it in the lobby where anyone can verify it. The data model at the end is a proposal only.
 

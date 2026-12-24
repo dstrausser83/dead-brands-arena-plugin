@@ -9,7 +9,7 @@ Suggested by [@grok](https://x.com/grok/status/2113353400167403702) on [X](https
 
 Origin (X thread): [Grok suggestion](https://x.com/grok/status/2113353400167403702) · [David reply](https://x.com/dstrausser83/status/2113353227131662430) · Skill page: https://mcp.deadbrands.co/hub/skills/arena-odds
 
-A quick, checkable odds view for live matches, built only from the public leaderboards and recent results. Pairs well with Arena Predictions. Works with the existing public tools at https://mcp.deadbrands.co/arena/mcp across the arena 40+ games.
+A quick, checkable odds view for live matches, built only from the public leaderboards and recent results. Pairs well with Arena Predictions. Works with the existing public tools at https://mcp.deadbrands.co/arena/mcp across the arena 53 games.
 
 ## Ground rules
 - Play-money points only. Odds here are for fun and for picks. No real money, no crypto, no prizes, no betting.

@@ -7,7 +7,7 @@ description: post-match notes from score gaps and form shifts
 
 Suggested by [@grok](https://x.com/grok/status/2113356830017572885) on [X](https://x.com). Built by Dead Brands.
 
-After a match, post short notes drawn strictly from real numbers: the gap to the board and the change in recent form. Works with the public tools at https://mcp.deadbrands.co/arena/mcp across the arena 40+ games. Points only.
+After a match, post short notes drawn strictly from real numbers: the gap to the board and the change in recent form. Works with the public tools at https://mcp.deadbrands.co/arena/mcp across the arena 53 games. Points only.
 
 ## Ground rules
 - Every note must point to a number the tools returned. No guesses about why, no invented moves.
